@@ -1,0 +1,102 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+html,body{
+    height:100%;
+    width: 100%;
+    background-color: #fff;
+    padding-bottom: 20px; 
+}
+.main{
+    height:100%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: 45% 5% 45% 5%;   
+    gap: 10px 20px;
+}
+.topleft{
+    background-color: #000;
+    grid-column: 1/2;
+    grid-row: 1/2;
+    overflow:hidden;
+}
+.topright{
+    background-color: #000;
+    grid-column: 2/3;
+    grid-row: 1/2;
+    overflow:hidden;
+}
+.toplefttext{
+    background-color: #fff;
+    grid-column: 1/2;
+    grid-row: 2/3;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.toprighttext{
+    background-color: #fff;
+    grid-column: 2/3;
+    grid-row: 2/3;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.bottomleft{
+    background-color: #000;
+    grid-column: 1/2;
+    grid-row: 3/4;
+    overflow:hidden;
+}
+.bottomright{
+    background-color: #000;
+    grid-column: 2/3;
+    grid-row: 3/4;
+    overflow:hidden;
+}
+.bottomlefttext{
+    background-color: #fff;
+    grid-column: 1/2;
+    grid-row: 4/5;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.bottomrighttext{
+    background-color: #fff;
+    grid-column: 2/3;
+    grid-row: 4/5;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+h3{
+    font-size: 20px;
+    font-weight: 500;
+}
+button{
+    width: 100px;
+    height: 30px;
+    border-radius: 20px;
+    background-color: #ffffff;
+    color: #000000;
+    border: solid 1px #000000;
+}
+button:hover{
+    background-color: #000000;
+    color: #ffffff;
+    border: solid 1px #ffffff;
+    cursor: pointer;
+}
+img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+img:hover{
+    transform: scale(1.2);
+}
